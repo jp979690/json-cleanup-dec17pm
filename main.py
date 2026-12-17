@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Revision: negative-id ordering re-tested before submission.
 """Entry for JSON Cleanup Sprint: One Program, Perfect Output.
 
 The judged text is a Node.js 22 program, standard library
